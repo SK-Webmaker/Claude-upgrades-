@@ -70,6 +70,9 @@ so nobody has to remember. The questions are for what the API cannot see.
   hours (13 open days before Christmas), naughty-or-nice hair list, a "Hair
   Wrapped" year-in-review carousel, summer 2026's five trend shades with prices,
   and a beach/pool survival carousel. Summer Christmas throughout.
+- **Sent 24 Nov** to Sha from yewankiri@gmail.com (the account that sends her
+  weekly emails), through the Composio Gmail connector because `.env` was
+  missing — subject "Your Christmas posts — 6 posts, 2 videos (27 Nov – 16 Dec)".
 - **No live read:** the session's `.env` was not present, so the account could
   not be checked. Run `node scripts/check-creds.mjs` and `node src/cli.js
   posted` at the next /start.
