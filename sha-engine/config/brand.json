@@ -211,6 +211,24 @@
         }
       ],
       "note": "Priced as a bundle. Booked separately the nearest equivalents in this file come to roughly $350 (Partial Blonde from $240 + toner $45 + treatment $30 + blow dry $35), so this is a real saving, not a rounded one. Invariant 7 forbids introducing a discount unprompted — this one was explicitly asked for by the operator, which the invariant allows. Do not extend it, repeat it weekly, or invent further offers off the back of it."
+    },
+    {
+      "id": "christmas-bond-2026",
+      "name": "The Christmas Bond — K18 with any December colour package",
+      "type": "value-add",
+      "requestedBy": "operator, 24 Nov 2026",
+      "status": "proposed — Sha confirms before it is posted",
+      "limitedTime": true,
+      "valid": "appointments 1–24 December 2026",
+      "includes": [
+        {
+          "item": "K18 Treatment",
+          "standalonePrice": 45
+        }
+      ],
+      "appliesTo": "category: colour package",
+      "terms": "With any colour package for a December appointment, 1–24 Dec. One per client. Not with other offers.",
+      "note": "Asked for by the operator ('do a Christmas promo'), which invariant 7 allows. Built as a value-add rather than money off so full colour prices stay intact. Do not extend past 24 December or repeat it without being asked."
     }
   ],
   "voice": {

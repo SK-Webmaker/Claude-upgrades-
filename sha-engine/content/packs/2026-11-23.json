@@ -1,0 +1,308 @@
+{
+  "weekOf": "2026-11-23",
+  "authoredBy": "gloss — Christmas campaign",
+  "title": "A Melbourne Christmas",
+  "thesis": "Six posts to carry Hair by Sha from late November to Christmas: a Christmas promo built as a gift rather than a discount, an advent calendar of her real December hours, a naughty-or-nice hair list, a 'Hair Wrapped' year-in-review carousel for the week everyone shares theirs, this summer's five trend shades with prices, and a beach-and-pool survival carousel for the week people pack. Southern hemisphere throughout — Christmas here is summer. Drawn hair only, Kairo's hours, every price from brand.json.",
+  "projection": "No live read this time: the session's credentials were not available, so followers and engagement are unmeasured rather than flat — check them at the next /start. The last measured point was 186 followers and 3.33% engagement on 5 October. The plan is built on three true pressures, not targets: thirteen open days before Christmas, the weekends filling first, and colour needing a few days before the photos. Target for the campaign: the Christmas Bond posted and pinned, at least ten 'Bond' DMs, and the two December weekends full. Next week's /start should check which of these went up, and the January gloss on the last beach slide sets up the first week of 2027.",
+  "posts": [
+    {
+      "id": "xm-p4-christmas-bond",
+      "day": "Friday 27 Nov",
+      "postAt": "2026-11-27T19:00:00+11:00",
+      "type": "offer",
+      "medium": "image",
+      "title": "The Christmas Bond",
+      "image": "xm-p4-christmas-bond.png",
+      "imageAlt": "A deep berry-red card. 'The Christmas Bond.' in large cream and gold serif, with sparkles. On the right, a drawn fig-green gift box tied with a gold ribbon and bow, and a cream gift tag reading 'To: your hair — K18, on me, $45 value'. On the left: 'Book any colour package for December and your K18 treatment is on me', a line on what K18 does, a pill reading Colour packages from $150 and one reading Wed, Fri, Sat, Sun. Three steps across the foot: DM me Bond, pick a December date, K18 goes in on me. Small print: with any colour package for a December appointment, 1–24 Dec, one per client, not with other offers. A gold bar reads DM me to claim yours.",
+      "whyItWorks": "The operator asked for a Christmas promo, and this one is a gift rather than a discount: every colour price stays exactly where it is, and the $45 K18 treatment goes on top. That keeps her specialist positioning intact, puts her K18 certification in front of every colour client, and pushes December bookings toward the $150–$420 colour band where her chair earns. 'DM me Bond' is a one-word reply, which is the lowest-effort booking start Instagram has. It launches before December so the weekends fill early.",
+      "caption": {
+        "hook": "My Christmas gift to your hair 🎁",
+        "body": "Book any colour package for a December appointment and your K18 treatment is on me. K18 repairs the bonds that colour and heat break, so the colour you wear to every Christmas party goes in on stronger hair. Packages start from $150. One per client, 1 to 24 December.",
+        "cta": "DM me the word Bond and pick your date.",
+        "hashtags": [
+          "#camberwellhair",
+          "#melbournecolourist",
+          "#k18hair",
+          "#christmashair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Confirm the offer is one you are happy to run before posting — it is a $45 treatment on the house with every December colour package.",
+        "Friday 27 November, evening. Then share it to your story every Wednesday until 23 December.",
+        "When someone DMs 'Bond', reply with your next two open December dates rather than a link."
+      ]
+    },
+    {
+      "id": "xm-p2-december",
+      "day": "Sunday 29 Nov",
+      "postAt": "2026-11-29T10:00:00+11:00",
+      "type": "quiet-day",
+      "medium": "image",
+      "title": "December, decoded",
+      "image": "xm-p2-december.png",
+      "imageAlt": "An ink card styled as an advent calendar for December 2026, laid out Monday to Sunday. 'December, decoded.' in cream and gold serif, with '13 doors before Christmas. Each gold one is a day I'm in the chair, with its hours.' The open days are raised gold doors showing the date and hours: Wednesdays 2, 9, 16 and 23 (11–6), Fridays 4, 11 and 18 (11–7), Saturdays 5, 12 and 19 (9–5) and Sundays 6, 13 and 20 (11–4). Mondays, Tuesdays and Thursdays are dashed outlines marked closed. The 19th and 20th are tagged Last weekend, the 23rd Last one, and the 25th is a berry tile with a gold star reading Christmas. A gold bar reads DM me your door.",
+      "whyItWorks": "Advent calendars are the format everyone is opening in December, and this one is genuinely useful: it shows her real Kairo hours across the month, so nobody books a closed Tuesday. The scarcity is true and countable — thirteen open days before Christmas — which beats any invented 'limited spots' line. It goes up the day before December starts, when people plan the month.",
+      "caption": {
+        "hook": "Thirteen doors before Christmas.",
+        "body": "Every gold door is a day I am in the chair, with its hours. The weekends go first, and the last weekend before Christmas is Saturday 19 and Sunday 20 December.",
+        "cta": "DM me your door and I will hold it.",
+        "hashtags": [
+          "#camberwellhair",
+          "#melbournehairdresser",
+          "#christmashair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Sunday 29 November, morning.",
+        "Pin it to the top of your profile for December, so anyone landing on the page sees your days."
+      ]
+    },
+    {
+      "id": "xm-p1-naughty-nice",
+      "day": "Wednesday 2 Dec",
+      "postAt": "2026-12-02T08:00:00+11:00",
+      "type": "entertainment",
+      "medium": "image",
+      "title": "Naughty or nice?",
+      "image": "xm-p1-naughty-nice.png",
+      "imageAlt": "A fig-green card titled 'Naughty or nice?' with 'Your hair has a list too.' Below, a cream list card edged with a berry and green ribbon stripe and a drawn berry bow in the corner, split into two columns. Nice, with a green tick: heat protectant every single time; rinsing lukewarm; a silk pillowcase; a gloss between colours; booking before the rush. Naughty, with a berry cross: box dye before the party, then asking me to fix it on the 23rd; purple shampoo daily; pool with no rinse first; straightener on max; washing it the day after a fresh colour. A gold bar reads Which list are you on?",
+      "whyItWorks": "It is the most Christmas format there is, and it teaches ten habits without a single lecture. People see themselves on one side or the other, which is what makes them comment and send it to a friend. The 'fix it on the 23rd' line is the joke every colourist will recognise and every client will laugh at, and it quietly tells them not to leave colour to the last week.",
+      "caption": {
+        "hook": "Naughty or nice? Your hair has a list too 🎄",
+        "body": "Be honest. Heat protectant every time, or the straightener on max? Lukewarm rinse, or the hottest shower in Melbourne? I have checked it twice.",
+        "cta": "Comment naughty or nice, and send it to the friend who is definitely on the naughty list.",
+        "hashtags": [
+          "#camberwellhair",
+          "#melbournehairdresser",
+          "#christmashair",
+          "#haireducation",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Wednesday 2 December, morning.",
+        "Reply to every 'naughty' comment with the one fix that matters most for them."
+      ]
+    },
+    {
+      "id": "xm-c1-wrapped",
+      "day": "Friday 4 Dec",
+      "postAt": "2026-12-04T19:00:00+11:00",
+      "type": "entertainment",
+      "medium": "carousel",
+      "title": "Your 2026 Hair Wrapped",
+      "image": "xm-c1-1.png",
+      "slides": [
+        "xm-c1-1.png",
+        "xm-c1-2.png",
+        "xm-c1-3.png",
+        "xm-c1-4.png",
+        "xm-c1-5.png",
+        "xm-c1-6.png"
+      ],
+      "imageAlt": "Six-slide carousel in a bold year-in-review style, with a segmented progress bar across the top of each slide. Cover: violet, berry, gold and fig blobs with 'Your 2026 Hair Wrapped' in heavy type and a diagonal ribbon reading Your year in hair. Slide 2, gold: 'You spent 9,125 minutes with a straightener this year' — 25 minutes a day is six days of heat — with the fix, heat protectant every time. Slide 3, fig green with a drawn butter-blonde lock: 'Your top colour: Butter blonde', number one on this summer's trend list, runners-up biscuit blonde, iced espresso and digital copper. Slide 4, rose: 'Your top style, on repeat: the messy bun', and the fix, a claw clip moved around. Slide 5, ink: 'Your 2027 era is… Pick one.' with three cards: the low-maintenance era, balayage from $340; the glossy era, toner and gloss $45; the brunette era, full colour from $110. Slide 6, gold: 'Start the era early', the last weekend before Christmas Saturday 19 and Sunday 20 December, Saturday 9–5 and Sunday 11–4, and DM me to book.",
+      "whyItWorks": "Year-in-review 'Wrapped' carousels are the format of early December — the carousel-trend roundups this month lead with them — and this posts in the same week everyone is sharing their music year. It is written to the viewer, so it is relatable rather than a brag, and the 'probably' keeps it honest: the straightener number is plain arithmetic (25 minutes × 365 days), not a fake statistic. Two slides carry real fixes, one carries the season's trend colours, and the 'pick your era' slide is a price list people will actually read.",
+      "caption": {
+        "hook": "Your 2026 Hair Wrapped is here. Swipe for your year, probably.",
+        "body": "Your top colour, your most-played style, and how many minutes you spent with a straightener. Then pick your 2027 era: low-maintenance, glossy or brunette.",
+        "cta": "Comment your era, and send it to the friend whose top style was the messy bun.",
+        "hashtags": [
+          "#hairwrapped",
+          "#camberwellhair",
+          "#melbournecolourist",
+          "#balayagemelbourne",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Upload all six slides in order.",
+        "Friday 4 December, evening — the week everyone is sharing their year-in-review.",
+        "Share slide 5 to your story with a poll sticker: Low-maintenance / Glossy / Brunette."
+      ]
+    },
+    {
+      "id": "xm-p3-summer-shades",
+      "day": "Sunday 6 Dec",
+      "postAt": "2026-12-06T10:00:00+11:00",
+      "type": "price",
+      "medium": "image",
+      "title": "Summer, in five shades",
+      "image": "xm-p3-summer-shades.png",
+      "imageAlt": "A warm cream card styled like a set of paint chips. 'Summer, in five shades.' in black and berry serif, with 'This season's trend list, with what each one actually costs in my chair.' Five chips, each with a drawn lock of hair above a white label: 01 Butter blonde, creamy and soft, from $340; 02 Biscuit blonde, warm bronde, from $240; 03 Iced espresso, rich brunette with cool shine, from $110; 04 Digital copper, apricot to ember, from $110; 05 White blonde, the New Year's Eve one, from $420. A sixth chip in fig green asks 'Which one's yours? Comment the name.' An ink bar reads Comment your shade.",
+      "whyItWorks": "The five shades are this season's trend list from Wella Australia, so it is trend-based in the literal sense, and paint chips are the most saveable way to show colour. Each chip carries the service it maps to and its starting price from brand.json, which turns a trend post into a price list people screenshot before the holidays. White blonde is labelled for New Year's Eve, which seeds a booking for the last week of the year.",
+      "caption": {
+        "hook": "Summer 2026, in five shades.",
+        "body": "Butter blonde, biscuit blonde, iced espresso, digital copper and white blonde — this season's trend list, with what each one costs in my chair.",
+        "cta": "Comment the shade you want and I will tell you if it suits your skin.",
+        "hashtags": [
+          "#hairtrends2026",
+          "#blondehairmelbourne",
+          "#camberwellhair",
+          "#melbournecolourist",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Sunday 6 December, morning.",
+        "Answer each shade comment with one line on whether it would suit them — that reply is the consultation starting."
+      ]
+    },
+    {
+      "id": "xm-c2-beach",
+      "day": "Wednesday 16 Dec",
+      "postAt": "2026-12-16T08:00:00+11:00",
+      "type": "education",
+      "medium": "carousel",
+      "title": "Christmas at the beach",
+      "image": "xm-c2-1.png",
+      "slides": [
+        "xm-c2-1.png",
+        "xm-c2-2.png",
+        "xm-c2-3.png",
+        "xm-c2-4.png",
+        "xm-c2-5.png"
+      ],
+      "imageAlt": "Five-slide carousel. Cover: a pink, cream and berry striped beach towel above a deep sea-teal panel, with a drawn water drop, the label An Australian Christmas, and 'Chlorine. Salt. Sun.' with 'Three ways your colour fades over the holidays, and the one-minute fix for each.' Slide 2, the pool, teal: '01 Wet it first' beside a drawn blonde lock under rippling water lines. Slide 3, the beach, brown: '02 Leave-in, then salt' beside a honey lock over drawn sand. Slide 4, the sun, berry: '03 Hat, not hairspray' beside a copper lock under a drawn sun. Slide 5, cream: 'Brassy by January?' beside a lock that is flat and brassy above a gold line and glossy butter blonde below it with a violet gloss drop, a toner and gloss in 45 minutes, $45, and her hours Wed 11–6, Fri 11–7, Sat 9–5, Sun 11–4.",
+      "whyItWorks": "Christmas in Melbourne is summer, and the week before it is when people pack for the beach and the pool. Every tip is true and costs nothing, which is what makes a carousel worth saving. The last slide turns the problem the first four slides describe into the cheapest booking on her menu, $45, and plants the January gloss before anyone has left town.",
+      "caption": {
+        "hook": "An Australian Christmas is chlorine, salt and sun. Here is how your colour survives it ☀️",
+        "body": "Wet it with tap water before the pool. Leave-in conditioner before the beach. A hat at lunch. And if it comes home brassy anyway, a toner and gloss puts the tone and shine back in 45 minutes.",
+        "cta": "Save it for the holidays, and send it to whoever you are going away with.",
+        "hashtags": [
+          "#camberwellhair",
+          "#melbournecolourist",
+          "#summerhair",
+          "#blondehairmelbourne",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Upload all five slides in order.",
+        "Wednesday 16 December, morning — the week people pack."
+      ]
+    }
+  ],
+  "videoGuides": [
+    {
+      "id": "xm-v1-wrapped-talk",
+      "title": "My 2026, wrapped — to camera",
+      "lengthSec": [
+        15,
+        25
+      ],
+      "difficulty": "Easy — you, to camera, one take",
+      "copyThis": {
+        "url": "https://www.instagram.com/p/DSNvOxhDNL0/",
+        "creator": "Instagram carousel trends roundup — Wrapped-style posts lead the list",
+        "whatItIs": "Your own year in review, said to camera: the service you did most, the question you got asked most, and the colour you are proudest of.",
+        "whyItCopies": "The Wrapped carousel is the viewer's year. This is yours, in your own voice — and your top reels are you on camera.",
+        "howToCopy": [
+          "Phone at eye height in your chair, salon behind you, no client in shot.",
+          "First words: 'My 2026 hair year, wrapped.'",
+          "Then three beats: 'Most-booked service — …' 'Question I got asked most — …' 'Colour I am proudest of — …' Use your real answers.",
+          "End: 'What's your 2027 hair era?' and stop."
+        ]
+      },
+      "alsoWatch": [
+        {
+          "url": "https://trakto.studio/en/blog/year-in-review-post-for-brands",
+          "creator": "Year-in-review posts for brands",
+          "what": "Why the year-in-review format earns shares in December"
+        }
+      ],
+      "references": [
+        "https://www.instagram.com/p/DSNvOxhDNL0/",
+        "https://trakto.studio/en/blog/year-in-review-post-for-brands"
+      ],
+      "hook": "First words, no greeting: \"My 2026 hair year, wrapped.\"",
+      "shots": [
+        "0–2s — you, mid-shot, saying the hook.",
+        "2–8s — most-booked service.",
+        "8–14s — the question you got asked most.",
+        "14–20s — the colour you are proudest of.",
+        "20–23s — 'What's your 2027 hair era?'"
+      ],
+      "onScreenText": [
+        "0.3s — My 2026 hair, wrapped",
+        "2s — Most booked: …",
+        "8s — Most asked: …",
+        "14s — Proudest of: …",
+        "20s — Your 2027 era?"
+      ],
+      "audio": "Your voice, no music. It is a person talking, not an advert.",
+      "caption": {
+        "hook": "My 2026 hair year, wrapped.",
+        "body": "Most-booked service, most-asked question, and the colour I am proudest of. Thank you for every single appointment this year.",
+        "cta": "Tell me your 2027 hair era in the comments.",
+        "hashtags": [
+          "#hairwrapped",
+          "#camberwellhair",
+          "#melbournecolourist",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "watchFor": "Making up an answer. If you do not know your most-booked service, check Kairo — the real number is more interesting than a guess."
+    },
+    {
+      "id": "xm-v2-party-blowwave",
+      "title": "Make a blow wave last two Christmas parties",
+      "lengthSec": [
+        12,
+        20
+      ],
+      "difficulty": "Easy — you, to camera, one take",
+      "copyThis": {
+        "url": "https://salonserve.com/blogs/beauty/christmas-salon-ideas-2026",
+        "creator": "Christmas salon ideas 2026 — party-season services and content",
+        "whatItIs": "Three tips, fifteen seconds: how to keep one blow wave going from a Friday party to a Saturday one.",
+        "whyItCopies": "Your best post by rate is the 'blow wave lasts three to five days' reel. This is the party-season version of the same fact.",
+        "howToCopy": [
+          "Phone at eye height, salon behind you.",
+          "First words: 'One blow wave, two Christmas parties.'",
+          "Hold up a finger for each: 'Sleep on silk.' 'Loose high bun overnight — no elastic, use a scrunchie.' 'Dry shampoo at the roots before it looks like it needs it.'",
+          "Stop. No sign-off."
+        ]
+      },
+      "alsoWatch": [
+        {
+          "url": "https://www.lockhart-meyer.co.uk/christmas-salon-social-media-marketing-ideas/",
+          "creator": "21 Christmas salon social media ideas",
+          "what": "Festive opening hours and party-season posts that book"
+        }
+      ],
+      "references": [
+        "https://salonserve.com/blogs/beauty/christmas-salon-ideas-2026",
+        "https://www.lockhart-meyer.co.uk/christmas-salon-social-media-marketing-ideas/"
+      ],
+      "hook": "First words: \"One blow wave, two Christmas parties.\"",
+      "shots": [
+        "0–2s — hook.",
+        "2–6s — one finger: silk pillowcase.",
+        "6–11s — two fingers: loose high bun with a scrunchie.",
+        "11–16s — three fingers: dry shampoo early."
+      ],
+      "onScreenText": [
+        "0.3s — 1 blow wave, 2 parties",
+        "2s — 1. Sleep on silk",
+        "6s — 2. Loose high bun",
+        "11s — 3. Dry shampoo early"
+      ],
+      "audio": "Your voice. If you want music, keep it low under your voice and pick it in the app — if a track will not attach, that is the business account, take the next one.",
+      "caption": {
+        "hook": "One blow wave, two Christmas parties.",
+        "body": "Sleep on silk. Loose high bun with a scrunchie overnight. Dry shampoo at the roots before it looks like it needs it.",
+        "cta": "Send it to whoever has two parties this weekend.",
+        "hashtags": [
+          "#camberwellhair",
+          "#melbournehairdresser",
+          "#christmashair",
+          "#blowwave",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "watchFor": "Filming with the salon music playing. Keep the room quiet — background tracks get caught by Instagram's audio matching."
+    }
+  ]
+}

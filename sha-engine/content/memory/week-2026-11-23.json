@@ -1,0 +1,13 @@
+{
+  "capturedAt": "2026-11-24",
+  "weekOf": "2026-11-23",
+  "source": "none — no live read; the session's credentials (.env) were not present",
+  "account": { "username": "hairbysha_c", "followers": null, "averageEngagement": null, "note": "unmeasured, not zero; last measured 186 followers / 3.33% on 5 Oct" },
+  "campaign": "A Melbourne Christmas — 27 Nov to 16 Dec, six posts",
+  "promotion": "christmas-bond-2026 (K18 with any December colour package), operator-requested, Sha to confirm",
+  "hours": "Kairo: Wed 11–6, Fri 11–7, Sat 9–5, Sun 11–4; closed Mon, Tue, Thu. 13 open days 1–24 Dec.",
+  "predictionForNextWeek": {
+    "test": "Is the Christmas Bond posted and pinned, and does it produce 'Bond' DMs? Target 10+ and both December weekends full.",
+    "check": "Run the live read first — week 9 and the Christmas posts are all unverified."
+  }
+}

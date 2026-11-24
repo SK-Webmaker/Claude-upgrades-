@@ -56,6 +56,24 @@ The published/not-published check is now automatic — `node src/cli.js posted`
 matches the captions the system wrote against what is actually on the account,
 so nobody has to remember. The questions are for what the API cannot see.
 
+### Christmas campaign — 2026-11-23
+
+- **Operator's word (24 Nov):** Christmas posts, researched and trend-based, at
+  least five, a mix of posts and carousels — and **a Christmas promo**, which
+  the operator asked for (invariant 7 allows it when asked).
+- **Promo:** "The Christmas Bond" — K18 ($45) on her with any colour package
+  for a 1–24 December appointment, one per client. A value-add, not money off,
+  so colour prices stay intact. Recorded in `brand.json` → promotions with
+  status *proposed — Sha confirms before it is posted*. Do not extend or repeat
+  it without being asked.
+- **Delivered:** the promo (27 Nov), an advent calendar of her real December
+  hours (13 open days before Christmas), naughty-or-nice hair list, a "Hair
+  Wrapped" year-in-review carousel, summer 2026's five trend shades with prices,
+  and a beach/pool survival carousel. Summer Christmas throughout.
+- **No live read:** the session's `.env` was not present, so the account could
+  not be checked. Run `node scripts/check-creds.mjs` and `node src/cli.js
+  posted` at the next /start.
+
 ### Week of 2026-10-12
 
 - **Asked (5 Oct):** days to fill — **Saturday and Sunday**. From the chair —
