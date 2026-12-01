@@ -56,6 +56,22 @@ The published/not-published check is now automatic — `node src/cli.js posted`
 matches the captions the system wrote against what is actually on the account,
 so nobody has to remember. The questions are for what the API cannot see.
 
+### Extensions launch — 2026-11-30
+
+- **New services (operator, 1 Dec):** Sha now fits **tape-in** and **weft**
+  extensions. She wants to be known for offering both.
+- **Delivered:** five posts, 3–12 Dec — announcement, "Look closely" (weft row
+  called out), a six-slide tape-or-weft comparison, "Extensions, from a
+  colourist", and a five-rule care card. Plus two video guides (a row reveal on
+  a consenting client; tape-or-weft to camera).
+- **Photographs:** licensed Unsplash stock in `content/photos/stock/` (credits
+  in its README). No faces, and never captioned as her work — they show the
+  method. **Swap in her own extension clients, with consent, as soon as she has
+  them.** The tape method is a drawn cross-section (no free tape photo exists).
+- **Prices:** none printed. New installs are quoted at consultation; brand.json
+  only has Move-up/Refit $300 and Removal $100. Add install prices to
+  brand.json if she sets them.
+
 ### Christmas campaign — 2026-11-23
 
 - **Operator's word (24 Nov):** Christmas posts, researched and trend-based, at

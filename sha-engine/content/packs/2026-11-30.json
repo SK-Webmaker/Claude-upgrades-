@@ -1,0 +1,271 @@
+{
+  "weekOf": "2026-11-30",
+  "authoredBy": "gloss — extensions launch",
+  "title": "Tape & weft extensions",
+  "thesis": "Sha now fits tape and weft extensions. Five posts over ten days launch the service: an announcement, a 'look closely' callout that answers 'will people see them?', a six-slide honest comparison of the two methods, the reason to book them with a colourist, and a care card. Photographs are licensed Unsplash stock showing the methods (never captioned as her work); the tape method is a drawn cross-section. No install prices — new sets are quoted at consultation, and brand.json carries none.",
+  "projection": "Extensions are new on the menu, so the first goal is awareness: the announcement pinned, all five posts up between 3 and 12 December, and consultation DMs coming in. The single biggest upgrade from here is her own work: as soon as she has extension clients who say yes, swap the stock photos for real results — they will outperform anything else on the account.",
+  "posts": [
+    {
+      "id": "ext-e1-announce",
+      "day": "Thursday 3 Dec",
+      "postAt": "2026-12-03T19:00:00+11:00",
+      "type": "announcement",
+      "medium": "image",
+      "title": "Now in my chair: tape & weft extensions",
+      "image": "ext-e1-announce.png",
+      "imageAlt": "A full-bleed photograph from behind of a client with long, sleek blonde hair in a salon chair, the top section pinned up and a weft row being fitted, a stylist's hand at the left. It fades to near-black at the foot. Top left, a gold rule and New at Hair by Sha. Below, Now in my Camberwell chair, then 'Tape & weft extensions.' in large cream and gold serif, and 'Length and fullness, fitted by a colourist — matched to your colour, not just your length.' A gold bar reads Book an extensions consult, DM me. Licensed Unsplash photograph (credits in content/photos/stock/README.md) — shows the method, not her client.",
+      "whyItWorks": "A new service needs one clear, beautiful post that says it exists, and this is it: a real fitting photograph, full bleed, with nothing on it but the news and the one reason to book it with her. The line that does the selling is 'matched to your colour' — anyone can sell hair, but a colourist with twenty years matching it is the difference people pay for.",
+      "caption": {
+        "hook": "New in my chair: tape and weft extensions.",
+        "body": "Length, fullness, or both, fitted by a colourist, so the hair is matched to your colour rather than just your length. Every set starts with a consultation: I look at your hair, tell you which method suits, and quote it before any hair is ordered.",
+        "cta": "DM me the word extensions to book your consultation.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Thursday 3 December, evening.",
+        "Pin it to the top of your profile so everyone who lands on the page sees the new service.",
+        "Add it to a new story highlight called Extensions."
+      ]
+    },
+    {
+      "id": "ext-e2-look-closely",
+      "day": "Monday 7 Dec",
+      "postAt": "2026-12-07T19:00:00+11:00",
+      "type": "education",
+      "medium": "image",
+      "title": "Look closely",
+      "image": "ext-e2-look-closely.png",
+      "imageAlt": "A photograph from behind of a woman with long, dimensional blonde waves lifting her top section with one hand, revealing a dark weft row underneath. A thin gold ellipse circles the row, with a leader line to a cream pill reading The weft row. Top left: Weft extensions and 'Look closely.' in serif. Lower: 'Lift the top section and there it is. Let it down and it disappears.' A gold bar reads Invisible is the whole point. Licensed Unsplash photograph (credits in content/photos/stock/README.md) — shows the method, not her client.",
+      "whyItWorks": "The first question anyone has about extensions is 'will people see them?', and this answers it in one look: the row is there when the hair is lifted and gone when it is down. A callout circle turns a pretty photo into a lesson, which is what makes it saveable rather than just likeable.",
+      "caption": {
+        "hook": "Look closely. That row is the weft.",
+        "body": "Weft extensions sit on a row of small beads under your top section. Let the hair down and the row disappears. No adhesive, and the most volume in the fewest rows.",
+        "cta": "Comment tape or weft and I will tell you which one suits your hair.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Monday 7 December, evening.",
+        "Reply to every 'tape' or 'weft' comment with one honest line about their hair type."
+      ]
+    },
+    {
+      "id": "ext-e3-guide",
+      "day": "Tuesday 8 Dec",
+      "postAt": "2026-12-08T19:00:00+11:00",
+      "type": "education",
+      "medium": "carousel",
+      "title": "Tape or weft? The guide",
+      "image": "ext-e3-1.png",
+      "slides": [
+        "ext-e3-1.png",
+        "ext-e3-2.png",
+        "ext-e3-3.png",
+        "ext-e3-4.png",
+        "ext-e3-5.png",
+        "ext-e3-6.png"
+      ],
+      "imageAlt": "Six-slide carousel. Cover: a photograph from behind of two women side by side, one blonde and one brunette with long waves, under 'Tape or weft?'. Slide 2, Method 01 Tape-in: a clean labelled cross-section drawing — two extension panels pressing in on a fine slice of natural hair just below the scalp — over four facts: how it attaches, about one to two hours to fit, best for fine to medium hair, flat and light. Slide 3, Method 02 Weft: a close-up photograph of hands threading a beaded weft row, over four facts: hair sewn onto a row of small beads, longer to fit, best for medium to thick hair and big volume, snug for a day or two. Slide 4: 'The honest comparison' table, tape against weft, for attachment, fitting time, hair type, volume, move-ups (6–8 weeks against 6–10) and what to watch for. Slide 5: 'Tape if…' and 'Weft if…' cards and a note that in between is what the consultation decides. Slide 6: a photograph of a comb through long brunette hair, 'Not sure? Ask me.', what the consultation covers, her hours, and DM me extensions. Photographs are licensed Unsplash stock (credits in content/photos/stock/README.md) and show the methods, not her clients.",
+      "whyItWorks": "People shopping for extensions compare methods before they compare salons, and most salon posts only sell one method. A balanced comparison is the most saveable format there is, and it positions her as the person who will tell you honestly which one suits — the tape cross-section explains the method better than any photo could. The last slide hands the undecided straight to a consultation.",
+      "caption": {
+        "hook": "Tape or weft? Here is the honest comparison.",
+        "body": "How each one attaches, how long it takes to fit, who it suits and how often it needs moving up. Save it for when you are deciding.",
+        "cta": "Still torn? DM me the word extensions and we will work it out at a consultation.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Upload all six slides in order.",
+        "Tuesday 8 December, evening.",
+        "Add it to the Extensions highlight — it answers most of the questions you will be asked."
+      ]
+    },
+    {
+      "id": "ext-e4-colourist",
+      "day": "Thursday 10 Dec",
+      "postAt": "2026-12-10T19:00:00+11:00",
+      "type": "brand",
+      "medium": "image",
+      "title": "Extensions, from a colourist",
+      "image": "ext-e4-colourist.png",
+      "imageAlt": "Top half: a photograph of sewn weft bundles in several shades — copper, a rooted ash blonde, and a deep burgundy — laid on white fur. Bottom half, cream: 'Extensions, from a colourist.' in black and gold serif, then three numbered points: Matched — hair chosen against your roots, mids and ends; Blended — colour and a cut so the join disappears; Looked after — move-ups booked with your colour, by the same person, in one chair. An ink bar reads Book an extensions consult, 20+ years in colour. Licensed Unsplash photograph (credits in content/photos/stock/README.md) — shows the method, not her client.",
+      "whyItWorks": "This is the reason to choose her over every extensions-only salon, said plainly. The commonest complaint about extensions is a visible line where the colour does not match, and that is the one problem a colour specialist is best placed to solve. It turns twenty years of colour into the selling point of a brand-new service.",
+      "caption": {
+        "hook": "Extensions, from a colourist.",
+        "body": "The hair is matched against your roots, mids and ends, then blended in with colour and a cut so the join disappears. Move-ups are booked alongside your colour, with the same person, in one chair.",
+        "cta": "DM me to book an extensions consultation.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Thursday 10 December, evening."
+      ]
+    },
+    {
+      "id": "ext-e5-care",
+      "day": "Saturday 12 Dec",
+      "postAt": "2026-12-12T18:00:00+11:00",
+      "type": "education",
+      "medium": "image",
+      "title": "Extension care, in five rules",
+      "image": "ext-e5-care.png",
+      "imageAlt": "Left third: a photograph of a hand drawing a wide-tooth comb through long brunette hair. Right, on near-black: Save this, 'Extension care, in five rules.' and five numbered rules — brush from the ends up, holding the root; keep oils off the bonds; dry the roots fully, never sleep on them wet; a loose plait for bed; keep move-ups every six to eight weeks. A gold bar reads Tape & weft, now in my chair, DM me. Licensed Unsplash photograph (credits in content/photos/stock/README.md) — shows the method, not her client.",
+      "whyItWorks": "A care card is the most saved format in hair, and for extensions it does a second job: it shows a nervous first-timer that the upkeep is simple and that she will be guided through it. Every rule is standard extension aftercare from the comparison guides, so nothing is invented.",
+      "caption": {
+        "hook": "Extension care, in five rules. Save this.",
+        "body": "Brush from the ends up, holding the root. Keep oil and conditioner off the bonds. Dry the roots fully before bed. Plait it loosely for sleep. And keep your move-ups every six to eight weeks.",
+        "cta": "Questions about tape or weft? DM me.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "howToPost": [
+        "Saturday 12 December, evening.",
+        "Send it to every new extensions client after their fitting, too."
+      ]
+    }
+  ],
+  "videoGuides": [
+    {
+      "id": "ext-v1-row-reveal",
+      "title": "The row reveal — on a real client",
+      "lengthSec": [
+        8,
+        12
+      ],
+      "difficulty": "Easy — one shot, phone on a stand",
+      "copyThis": {
+        "url": "https://hairculture.org/weft-vs-tape-in-extensions/",
+        "creator": "Weft vs tape-in extensions — the 'can you see them?' question",
+        "whatItIs": "The back of an extensions client's head: you lift the top section to show the row, then let it fall and it disappears.",
+        "whyItCopies": "It is the live version of the 'Look closely' post, with her own client instead of stock — and real results will outperform any stock photo.",
+        "howToCopy": [
+          "Ask the client first, and film only the back of her head — no face.",
+          "Phone on a stand behind her, at head height, good window light.",
+          "Lift the top section for two seconds, then let it drop and run your fingers through it.",
+          "Stop the moment the row is hidden."
+        ]
+      },
+      "alsoWatch": [
+        {
+          "url": "https://fraeandco.com/blogs/hair-care/tape-in-vs-weft-extensions",
+          "creator": "Tape-in vs weft — what clients ask",
+          "what": "The questions first-time extension clients ask, to answer in comments"
+        }
+      ],
+      "references": [
+        "https://hairculture.org/weft-vs-tape-in-extensions/",
+        "https://fraeandco.com/blogs/hair-care/tape-in-vs-weft-extensions"
+      ],
+      "hook": "First frame: the top section already lifted, row showing. Text: 'Can you see them?'",
+      "shots": [
+        "0–2s — top section lifted, row visible.",
+        "2–4s — let it fall.",
+        "4–9s — fingers through the lengths; the row is gone."
+      ],
+      "onScreenText": [
+        "0.3s — Can you see them?",
+        "4s — Exactly."
+      ],
+      "audio": "A soft trending track is fine here — there is no talking. If one will not attach, that is the business account, so pick the next.",
+      "caption": {
+        "hook": "Can you see them? Exactly.",
+        "body": "Weft extensions, fitted under the top section. Lift it and there is the row. Let it down and it is gone.",
+        "cta": "DM me the word extensions for a consultation.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "watchFor": "A face in frame or a client who has not said yes. Ask, and keep it to the back of the head."
+    },
+    {
+      "id": "ext-v2-tape-or-weft",
+      "title": "Tape or weft — in fifteen seconds",
+      "lengthSec": [
+        12,
+        18
+      ],
+      "difficulty": "Easy — you, to camera, one take",
+      "copyThis": {
+        "url": "https://superiorhairextensions.com/blogs/superior-hair/tape-in-vs-weft-extensions-an-honest-comparison",
+        "creator": "Tape-in vs weft — an honest comparison",
+        "whatItIs": "You, to camera, answering the question every extensions enquiry starts with.",
+        "whyItCopies": "Your top reels are you on camera, and an honest answer to a common question is the format that gets saved.",
+        "howToCopy": [
+          "Phone at eye height, salon behind you.",
+          "First words: 'Tape or weft? Here's how I decide.'",
+          "'Fine hair, and you want it light and flat — tape.'",
+          "'Thicker hair, and you want serious volume — weft.'",
+          "'Not sure? That's what the consultation's for.' Stop."
+        ]
+      },
+      "alsoWatch": [
+        {
+          "url": "https://hairculture.org/weft-vs-tape-in-extensions/",
+          "creator": "Weft vs tape-in extensions",
+          "what": "Move-up timings and who each method suits"
+        }
+      ],
+      "references": [
+        "https://hairculture.org/weft-vs-tape-in-extensions/",
+        "https://superiorhairextensions.com/blogs/superior-hair/tape-in-vs-weft-extensions-an-honest-comparison"
+      ],
+      "hook": "First words, no greeting: \"Tape or weft? Here's how I decide.\"",
+      "shots": [
+        "0–2s — the hook.",
+        "2–7s — the tape line.",
+        "7–12s — the weft line.",
+        "12–15s — the consultation line."
+      ],
+      "onScreenText": [
+        "0.3s — Tape or weft?",
+        "2s — Fine hair → tape",
+        "7s — Thick hair, big volume → weft",
+        "12s — Not sure? Consult."
+      ],
+      "audio": "Your voice, no music.",
+      "caption": {
+        "hook": "Tape or weft? Here is how I decide.",
+        "body": "Fine hair, and you want it light and flat: tape. Thicker hair, and you want serious volume: weft. Somewhere in between: that is what the consultation is for.",
+        "cta": "DM me the word extensions to book one.",
+        "hashtags": [
+          "#hairextensionsmelbourne",
+          "#tapeextensions",
+          "#weftextensions",
+          "#camberwellhair",
+          "#hairbyshacamberwell"
+        ]
+      },
+      "watchFor": "Promising a price on camera. New installs are quoted at the consultation, because the hair is bought for each client."
+    }
+  ]
+}
