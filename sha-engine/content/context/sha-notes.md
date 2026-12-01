@@ -68,6 +68,9 @@ so nobody has to remember. The questions are for what the API cannot see.
   in its README). No faces, and never captioned as her work — they show the
   method. **Swap in her own extension clients, with consent, as soon as she has
   them.** The tape method is a drawn cross-section (no free tape photo exists).
+- **Sent 1 Dec** to Sha from yewankiri@gmail.com via the Composio Gmail
+  connector (no `.env` in the session) — "Your extensions launch posts — tape &
+  weft (3–12 Dec)".
 - **Prices:** none printed. New installs are quoted at consultation; brand.json
   only has Move-up/Refit $300 and Removal $100. Add install prices to
   brand.json if she sets them.
